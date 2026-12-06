@@ -1,0 +1,1 @@
+Small reusable UI pieces (service cards, stats, booking rows, notices and empty states) are currently colocated in `../App.jsx` for the initial hackathon build. They can be extracted here as the app grows.
